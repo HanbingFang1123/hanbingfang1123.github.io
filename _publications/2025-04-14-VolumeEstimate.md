@@ -1,7 +1,7 @@
 ---
 title: "Volume estimates for the singular sets of mean curvature flows"
 collection: publications
-category: manuscripts
+category: published
 permalink: /publications/2025-04-14-VolumeEstimate
 date: 2025-04-14
 excerpt: 'with Yu Li'
