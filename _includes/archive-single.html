@@ -45,7 +45,9 @@
       </p>
       {% if post.paperurl %}
         <p class="page__meta">
-          <a href="{{ post.paperurl }}" target="_blank" rel="noopener noreferrer">arXiv</a>
+          <a href="{{ post.paperurl }}" target="_blank" rel="noopener noreferrer">
+            {% if post.paperurl contains 'arxiv.org' %}arXiv{% else %}Download PDF{% endif %}
+          </a>
         </p>
       {% endif %}
     {% elsif post.collection == 'talks' %}
