@@ -1,7 +1,7 @@
 ---
 title: "On the structure of noncollapsed Ricci flow limit spaces"
 collection: publications
-category: manuscripts
+category: published
 permalink: /publications/2025-10-14-Structure
 date: 2025-10-14
 excerpt: 'with Yu Li'
