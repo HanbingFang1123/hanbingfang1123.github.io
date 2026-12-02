@@ -1,7 +1,7 @@
 ---
 title: "Singular sets in noncollapsed Ricci flow limit spaces"
 collection: publications
-category: manuscripts
+category: published
 permalink: /publications/2025-10-30-SingularSet
 date: 2025-10-30
 excerpt: 'with Yu Li'
